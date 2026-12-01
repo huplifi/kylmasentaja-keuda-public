@@ -12,6 +12,7 @@ Opiskelumuistiinpanoja kylmäasentajan opinnoista. Materiaali ei ole Keudan vira
 - [Kylmäkierron piirrosmerkit](kylmakierron-piirrosmerkit.md)
 - [Sähköopin perusteet](sahkoopin-perusteet.md)
 - [Kaavat ja yksiköt](kaavat-ja-yksikot.md)
+- [Ensiavun perusteet](ensiavun-perusteet.md)
 - [Kylmäkoneikon ohjaus](kylmakoneikon-ohjaus.md)
 - [Oikosulkumoottorit](oikosulkumoottorit.md)
 - [Releet ja kontaktorit](releet-ja-kontaktorit.md)
